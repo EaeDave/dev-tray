@@ -13,7 +13,7 @@
   "dependencies": {
     "@effect/platform": "^0.87.0",
     "effect": "^3.16.0",
-    "zod": "^3.25.67"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22.15.30",
