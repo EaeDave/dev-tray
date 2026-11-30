@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@john/presets": "github:JohnC0de/presets",
-    "electron": "^42.3.0",
+    "electron": "^42.11.18",
     "electron-builder": "^26.8.1"
   }
 }
