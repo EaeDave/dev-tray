@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@effect/platform": "^0.87.0",
-    "effect": "^3.16.0",
+    "effect": "^3.22.5",
     "zod": "^3.25.67"
   },
   "devDependencies": {
